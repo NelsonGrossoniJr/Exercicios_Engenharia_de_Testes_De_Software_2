@@ -1,0 +1,8 @@
+Exercício 9 – Testes de Rolagem e Elementos Visíveis/Invisíveis
+1) Escolha um teste que envolva rolagem da página (exemplo: Verify Scroll Up using 'Arrow' button and Scroll Down functionality) e implemente a automação.
+
+2) Explique a diferença entre visibilidade e presença de um elemento na página, e como isso impacta os testes automatizados.
+Um elemento presente apenas existe no código da página. Um elemento visível pode ser visto e interagido pelo usuário na tela. Para evitar falhas, seus testes devem sempre esperar pela visibilidade antes de tentar clicar ou digitar em um elemento.
+
+3) Caso tenha encontrado dificuldades para interagir com elementos que aparecem apenas ao rolar a tela, explique como resolveu o problema.
+Não tive dificuldades para interagir com os elementos.

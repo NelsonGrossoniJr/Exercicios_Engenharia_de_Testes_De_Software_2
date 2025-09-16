@@ -1,0 +1,19 @@
+Exercício 5 – Manipulação de Formulários e Componentes Web
+1) Escolha um teste que envolva preenchimento de formulários (exemplo: Contact Us Form) e automatize o processo utilizando Selenium.
+    Resposta no código!
+
+2) Explique como você lidou com diferentes elementos como:
+    A) Campos de entrada de texto
+        Para interagir com os campos de texto, a estratégia foi a seguinte:
+        * Localização do Elemento: Cada campo foi localizado individualmente usando seu id único através do comando driver.findElement(By.id("id_do_campo")). Por exemplo, By.id("userName") para o campo de nome.
+        * Preenchimento do Campo: Após localizar o elemento, o método sendKeys("texto desejado") foi utilizado para simular a digitação das informações dentro do campo.
+        * Verificação do Preenchimento: Para garantir que o texto foi inserido corretamente, o método getAttribute("value") foi usado para ler o valor atual do campo. Em seguida, assertEquals comparou o valor lido com o valor esperado, validando a etapa.
+
+    B) Botões de seleção (radio buttons, checkboxes)
+        Não foi necessário utilizar métodos para interagir com botões de seleção (radio buttons ou checkboxes), pois a página de teste (https://demoqa.com/text-box) e o formulário em questão não continham esses tipos de elementos.
+
+    C) Dropdowns (menus suspensos)
+        Não foi necessário utilizar métodos para interagir com dropdowns, pois o formulário automatizado neste código não possuía menus suspensos em sua estrutura.
+
+3) Caso tenha encontrado dificuldades com pop-ups ou alertas, explique como resolveu a situação.
+     Não houve problemas com pop-ups ou alertas porque a página de teste (https://demoqa.com/text-box) e o fluxo automatizado não geram nenhum desses elementos.

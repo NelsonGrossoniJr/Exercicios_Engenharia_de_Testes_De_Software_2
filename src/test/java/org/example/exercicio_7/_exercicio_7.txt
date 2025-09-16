@@ -1,0 +1,10 @@
+Exercício 7 – Captura de Screenshots de Páginas e Elementos
+1) Escolha um teste que envolva validação de interface (exemplo: Verify Test Cases Page) e implemente um script que capture screenshots da página ou de um elemento específico.
+    Resposta no código!
+
+2) Descreva um cenário onde a captura de screenshots pode ser útil para debug e evidências de testes automatizados.
+    Durante um teste automatizado que falha ao clicar em um botão, uma screenshot revela instantaneamente um problema visual que os logs não mostram — como um pop-up inesperado cobrindo o botão —, servindo como evidência visual para um debug rápido e preciso.
+
+3) Explique como salvar as imagens automaticamente no sistema de arquivos ou anexá-las a um relatório de testes.
+    Resposta no código!!
+

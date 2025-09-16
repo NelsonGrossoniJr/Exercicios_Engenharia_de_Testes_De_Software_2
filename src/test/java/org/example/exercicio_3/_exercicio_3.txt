@@ -1,0 +1,16 @@
+Exercício 3 – Interação com Elementos Web
+1) Escolha dois dos testes abaixo e implemente a automação utilizando Selenium WebDriver:
+    A) Register User (Automatizar o cadastro de um novo usuário)
+        Reposta no código!
+
+    B) Contact Us Form (Automatizar o envio de um formulário de contato)
+        Reposta no código!
+
+    C) Add Products in Cart (Automatizar a adição de um produto ao carrinho)
+        Reposta no código!
+
+    D) Add Review on Product (Automatizar a adição de uma avaliação em um produto)
+        Reposta no código!
+
+2) Ao final, explique os desafios encontrados ao interagir com campos de texto, botões e pop-ups na automação.
+    A automação de campos de texto e pop-ups foi tranquila. O único desafio foi com botões, que às vezes não estavam prontos para o clique devido ao tempo de carregamento da página. Resolvi isso usando esperas explícitas para sincronizar a ação com o momento em que o botão se tornava interativo.

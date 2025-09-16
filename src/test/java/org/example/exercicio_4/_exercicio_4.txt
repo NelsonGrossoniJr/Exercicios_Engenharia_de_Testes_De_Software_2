@@ -1,0 +1,16 @@
+Exercício 4 – Navegação entre Páginas e Teste de Login
+1) Escolha um dos testes abaixo e implemente a automação utilizando Selenium WebDriver:
+    C) Login User with correct email and password
+        Reposta no código!
+
+    B) Login User with incorrect email and password
+        Reposta no código!
+
+    A) Logout User
+        Reposta no código!
+
+2) Explique como o Selenium pode ser utilizado para verificar a URL da página e garantir que o login ou logout ocorreu corretamente.
+    Para garantir que uma ação como login ou logout ocorreu corretamente, você usa driver.getCurrentUrl() para obter a URL da página após a ação e a compara, usando um Assertion do seu framework de teste (como o JUnit), com a URL que você esperava que o navegador estivesse. Se as URLs forem iguais, o teste passa, confirmando que a navegação ocorreu como o esperado.
+
+3) Descreva como utilizar Cookies e Web Storage para armazenar sessões de usuários e evitar logins repetitivos.
+    Para evitar logins repetitivos, após a primeira autenticação, o servidor cria um "token de sessão" e o armazena no navegador. O método mais seguro e recomendado é usar Cookies com a flag HttpOnly, pois isso impede que scripts maliciosos acessem o token, e o navegador o envia automaticamente em cada requisição, mantendo o usuário logado. A alternativa, LocalStorage, é menos segura, pois o token fica vulnerável a roubo por qualquer script na página e exige que seu código o adicione manualmente a cada requisição. Portanto, use Cookies HttpOnly para sessões e LocalStorage apenas para dados não sensíveis, como preferências de interface.

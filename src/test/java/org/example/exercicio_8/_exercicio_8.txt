@@ -1,0 +1,16 @@
+Exercício 8 – Validação de Carrinho de Compras e Checkout
+1) Escolha um teste que envolva carrinho de compras e checkout e implemente a automação, por exemplo:
+ * Add Products in Cart
+ * Verify Product Quantity in Cart
+ * Place Order: Register while Checkout
+
+A) Explique como validar corretamente que os produtos foram adicionados ao carrinho e que a quantidade exibida está correta.
+    Resposta no código!
+
+B) Se houver necessidade de rolagem da página para visualizar elementos do carrinho, explique como utilizar scroll automático no Selenium.
+    Essa parte do código:
+        private void scrollParaBaixoEm300px() {
+            JavascriptExecutor executorJavascript = (JavascriptExecutor) driver;
+            executorJavascript.executeScript("window.scrollBy(0, 300);");
+        }
+    está cuidando da rolagem na página.
